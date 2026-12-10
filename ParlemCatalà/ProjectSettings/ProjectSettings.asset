@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 28
-  productGUID: a4dba0bba088444d1861839458913f3c
+  productGUID: 64f4a569a9ac74cf6acc3332612f11a3
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -260,8 +260,8 @@ PlayerSettings:
   iOSAutomaticallyDetectAndAddCapabilities: 1
   appleEnableProMotion: 0
   shaderPrecisionModel: 0
-  clonedFromGUID: 3c72c65a16f0acb438eed22b8b16c24a
-  templatePackageId: com.unity.template.urp-blank@17.0.14
+  clonedFromGUID: 97a66990ff3fe2e43b457b2b00d4d9d5
+  templatePackageId: 
   templateDefaultScene: Assets/Scenes/SampleScene.unity
   useCustomMainManifest: 0
   useCustomLauncherManifest: 0
@@ -931,7 +931,7 @@ PlayerSettings:
   cloudProjectId: 03f244f4-3be1-4ccf-8221-69cc0c19de88
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: "ParlemCatal\xE0"
+  projectName: 
   organizationId: unity_7438687af266bc2869c7
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0

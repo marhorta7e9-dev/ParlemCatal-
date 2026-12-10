@@ -5,18 +5,6 @@ EditorUserSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 5
   m_ConfigSettings:
-    QuickInstaller_com.unity.purchasing_installRecorded:
-      value: 2550581500
-      flags: 0
-    QuickInstaller_com.unity.services.levelplay_installRecorded:
-      value: 2550581500
-      flags: 0
-    RecentlyUsedSceneGuid-0:
-      value: 5a08575f5207595a0f5d59741173094444164f7d7d2a23317c7a4465bbe1646d
-      flags: 0
-    RecentlyUsedSceneGuid-1:
-      value: 540403005407580d0b5c587544770b1610164c782e2b7360292a4b65b0e4633a
-      flags: 0
     vcSharedLogLevel:
       value: 0d5e400f0650
       flags: 0

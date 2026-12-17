@@ -1422,6 +1422,9 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Assembly-CSharp.csproj" />
+    <ProjectReference Include="Unity.StarterAssets.csproj" />
+    <ProjectReference Include="Unity.StarterAssets.Editor.csproj" />
+    <ProjectReference Include="URPWizard.csproj" />
   </ItemGroup>
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
   <ItemGroup>

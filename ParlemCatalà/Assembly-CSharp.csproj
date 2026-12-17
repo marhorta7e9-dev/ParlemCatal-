@@ -66,6 +66,10 @@
     <Compile Include="Assets/StudiosAZE/Advanced First Person Movement System/Scripts/Movement/States/PlayerSprintState.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Assets/Starter Assets/Sample/Environment/Shaders/Built-in_RP/Triplanar.shader" />
+    <None Include="Assets/Starter Assets/Sample/Environment/Shaders/Built-in_RP/ArmatureShader.shader" />
+  </ItemGroup>
+  <ItemGroup>
     <Reference Include="UnityEngine">
       <HintPath>/Applications/Unity/Hub/Editor/6000.3.24f1/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.dll</HintPath>
       <Private>False</Private>
@@ -1352,6 +1356,9 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="Unity.StarterAssets.csproj" />
+    <ProjectReference Include="Unity.StarterAssets.Editor.csproj" />
+    <ProjectReference Include="URPWizard.csproj" />
   </ItemGroup>
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
   <ItemGroup>

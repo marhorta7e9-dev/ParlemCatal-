@@ -425,7 +425,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 58
+    y: 0
     width: 2227
     height: 36
   m_SerializedDataModeController:
@@ -691,7 +691,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 768
+    y: 698
     width: 1621.5
     height: 355
   m_SerializedDataModeController:
@@ -742,9 +742,7 @@ MonoBehaviour:
       m_Data: 50084
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 49990
-    - m_Data: 1000000000
-    - m_Data: 2147483647
+    - m_Data: 49274
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -777,7 +775,7 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 49990
+    - m_Data: 49274
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -860,8 +858,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1622.5
-    y: 94
+    x: 1623.5
+    y: 24
     width: 603.5
     height: 1029
   m_SerializedDataModeController:
@@ -912,7 +910,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 94
+    y: 24
     width: 222.5
     height: 648
   m_SerializedDataModeController:
@@ -931,8 +929,7 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_Data: 50144
+      m_SelectedIDs: []
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
@@ -984,8 +981,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 223.5
-    y: 94
+    x: 224.5
+    y: 24
     width: 447
     height: 648
   m_SerializedDataModeController:
@@ -1458,7 +1455,7 @@ MonoBehaviour:
   m_Size:
     m_Target: 9.590466
     speed: 2
-    m_Value: 10.780921
+    m_Value: 9.590466
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1513,8 +1510,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Game\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 672.5
-    y: 94
+    x: 673.5
+    y: 24
     width: 948
     height: 648
   m_SerializedDataModeController:

@@ -1,0 +1,38 @@
+fileFormatVersion: 2
+guid: d0ae45662a41b4ae0aa7ceb770ab24e6
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 14
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Nunito
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: e197466ac694f4a67b8a3123f5d654b9, type: 3}
+  - {fileID: 12800000, guid: 39945e0ee9dda4eb78d2e20e09b4f5c5, type: 3}
+  - {fileID: 12800000, guid: 2a4b2a01401374ab5a507ff20dc6931b, type: 3}
+  - {fileID: 12800000, guid: 4ffc97a94f89e4e78b1d2b54272de72f, type: 3}
+  - {fileID: 12800000, guid: adb3b101ea0cd4a50ba9a41dc1a2eea4, type: 3}
+  - {fileID: 12800000, guid: a348e5bd93e6843098b20830933306f4, type: 3}
+  - {fileID: 12800000, guid: b26606a10cf0348529984fd98b0977cb, type: 3}
+  - {fileID: 12800000, guid: 7ad4305142c6e42789edc9273c5cc581, type: 3}
+  - {fileID: 12800000, guid: 4007e5109f00c44f4b340be843c26c10, type: 3}
+  - {fileID: 12800000, guid: 9bc98b120fef54256ab9a95eac38469b, type: 3}
+  - {fileID: 12800000, guid: f9efb4d357a7a4f859f83f001c97e624, type: 3}
+  - {fileID: 12800000, guid: 77d84557200144826836efaf97ceb6c0, type: 3}
+  - {fileID: 12800000, guid: 9ea2b3214447045e4a6eccbfd508fa1f, type: 3}
+  - {fileID: 12800000, guid: 3048d5bab308343b5ac5789995b5bf88, type: 3}
+  - {fileID: 12800000, guid: aca88893713f847fb91028f8bba009bf, type: 3}
+  - {fileID: 12800000, guid: 4d2102b0d0ab3420e91f585fc547b44a, type: 3}
+  - {fileID: 12800000, guid: 436579a2e9be44314bcb00f4e95d9330, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

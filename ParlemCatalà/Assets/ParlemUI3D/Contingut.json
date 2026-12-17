@@ -1,0 +1,342 @@
+{
+  "words": [
+    {
+      "label": "Llet",
+      "cat": "Aliments",
+      "icon": "milk"
+    },
+    {
+      "label": "Fanal",
+      "cat": "El poble",
+      "icon": "lantern"
+    },
+    {
+      "label": "Plat",
+      "cat": "Estris",
+      "icon": "plate"
+    },
+    {
+      "label": "Taula",
+      "cat": "Mobles",
+      "icon": "table"
+    },
+    {
+      "label": "Llit",
+      "cat": "Mobles",
+      "icon": "bed"
+    },
+    {
+      "label": "Arbre",
+      "cat": "El poble",
+      "icon": "tree"
+    },
+    {
+      "label": "Banc",
+      "cat": "El poble",
+      "icon": "benchIcon"
+    },
+    {
+      "label": "Tomàquet",
+      "cat": "Aliments",
+      "icon": "tomato"
+    },
+    {
+      "label": "Ganivet",
+      "cat": "Estris",
+      "icon": "knife"
+    },
+    {
+      "label": "Poma",
+      "cat": "Aliments",
+      "icon": "apple"
+    },
+    {
+      "label": "Pa",
+      "cat": "Aliments",
+      "icon": "bread"
+    },
+    {
+      "label": "Cadira",
+      "cat": "Mobles",
+      "icon": "chair"
+    }
+  ],
+  "questions": [
+    {
+      "type": "imatges",
+      "phrase": "Cadira",
+      "answers": [
+        "chair",
+        "table",
+        "bed",
+        "sofa"
+      ],
+      "correct": 0,
+      "word": 11
+    },
+    {
+      "type": "imatges",
+      "phrase": "Taula",
+      "answers": [
+        "chair",
+        "table",
+        "bed",
+        "sofa"
+      ],
+      "correct": 1,
+      "word": 3
+    },
+    {
+      "type": "imatges",
+      "phrase": "Llit",
+      "answers": [
+        "chair",
+        "table",
+        "bed",
+        "sofa"
+      ],
+      "correct": 2,
+      "word": 4
+    },
+    {
+      "type": "fitxes",
+      "phrase": "La nena menja una poma.",
+      "answers": [
+        "menja",
+        "La",
+        "poma",
+        "nena",
+        "una"
+      ],
+      "correct": -1,
+      "word": -1
+    },
+    {
+      "type": "fitxes",
+      "phrase": "La mare cuina el sopar.",
+      "answers": [
+        "mare",
+        "La",
+        "cuina",
+        "sopar",
+        "el"
+      ],
+      "correct": -1,
+      "word": -1
+    },
+    {
+      "type": "fitxes",
+      "phrase": "El gat dorm al sofà.",
+      "answers": [
+        "gat",
+        "El",
+        "dorm",
+        "sofà",
+        "al"
+      ],
+      "correct": -1,
+      "word": -1
+    },
+    {
+      "type": "fitxes",
+      "phrase": "La germana escolta la ràdio.",
+      "answers": [
+        "ràdio",
+        "escolta",
+        "germana",
+        "La",
+        "la"
+      ],
+      "correct": -1,
+      "word": -1
+    },
+    {
+      "type": "fitxes",
+      "phrase": "El tren ha arribat tard.",
+      "answers": [
+        "arribat",
+        "tren",
+        "El",
+        "ha",
+        "tard"
+      ],
+      "correct": -1,
+      "word": -1
+    },
+    {
+      "type": "fitxes",
+      "phrase": "Vaig al supermercat a comprar.",
+      "answers": [
+        "supermercat",
+        "Vaig",
+        "comprar",
+        "al",
+        "a"
+      ],
+      "correct": -1,
+      "word": -1
+    },
+    {
+      "type": "opcionsAula",
+      "phrase": "La nen juga al parc.",
+      "answers": [
+        "El nena juga al parc.",
+        "La nena juga al parc.",
+        "La nenes juga al parc.",
+        "La nena jugues al parc."
+      ],
+      "correct": 1,
+      "word": -1
+    },
+    {
+      "type": "opcionsAula",
+      "phrase": "Els gos són petits.",
+      "answers": [
+        "El gossos són petits.",
+        "Els gos són petit.",
+        "Els gossos són petits.",
+        "Les gossos són petits."
+      ],
+      "correct": 2,
+      "word": -1
+    },
+    {
+      "type": "opcionsAula",
+      "phrase": "Nosaltres està cansats.",
+      "answers": [
+        "Nosaltres estan cansats.",
+        "Nosaltres estem cansats.",
+        "Nosaltres està cansat.",
+        "Nosaltres sóc cansats."
+      ],
+      "correct": 1,
+      "word": -1
+    },
+    {
+      "type": "opcionsAula",
+      "phrase": "He comprat una llibre.",
+      "answers": [
+        "He comprat un llibres.",
+        "He comprat una llibres.",
+        "He comprat un llibre.",
+        "He comprat uns llibre."
+      ],
+      "correct": 2,
+      "word": -1
+    },
+    {
+      "type": "opcionsAula",
+      "phrase": "La casa és molt bonic.",
+      "answers": [
+        "La casa és molt bonica.",
+        "La casa són molt bonica.",
+        "La casa és molt bonics.",
+        "La casa està molt bonic."
+      ],
+      "correct": 0,
+      "word": -1
+    },
+    {
+      "type": "opcionsAula",
+      "phrase": "Jo tinc dos germana.",
+      "answers": [
+        "Jo tinc dues germanes.",
+        "Jo tinc dos germanes.",
+        "Jo tinc dues germana.",
+        "Jo té dues germanes."
+      ],
+      "correct": 0,
+      "word": -1
+    },
+    {
+      "type": "buit",
+      "phrase": "He de llegir aquest ____.",
+      "answers": [
+        "llibre",
+        "llapis",
+        "bolígraf",
+        "got"
+      ],
+      "correct": 0,
+      "word": -1
+    },
+    {
+      "type": "buit",
+      "phrase": "He deixat els iogurts a la ____.",
+      "answers": [
+        "porta",
+        "finestra",
+        "motxilla",
+        "nevera"
+      ],
+      "correct": 3,
+      "word": -1
+    },
+    {
+      "type": "buit",
+      "phrase": "Menjo espaguetis amb una ____.",
+      "answers": [
+        "tassa",
+        "ganivet",
+        "forquilla",
+        "got"
+      ],
+      "correct": 2,
+      "word": -1
+    },
+    {
+      "type": "buit",
+      "phrase": "Quan plou, agafo el ____.",
+      "answers": [
+        "ventall",
+        "llapis",
+        "paraigua",
+        "got"
+      ],
+      "correct": 2,
+      "word": -1
+    },
+    {
+      "type": "buit",
+      "phrase": "Per tallar el pa faig servir un ____.",
+      "answers": [
+        "plat",
+        "ganivet",
+        "got",
+        "llapis"
+      ],
+      "correct": 1,
+      "word": -1
+    }
+  ],
+  "recipes": [
+    {
+      "steps": [
+        "Agafa un tomàquet.",
+        "Agafa el ganivet.",
+        "Talla el tomàquet.",
+        "Posa el tomàquet al plat."
+      ],
+      "items": [
+        1,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "steps": [
+        "Agafa el pa.",
+        "Agafa el tomàquet.",
+        "Frega el pa amb tomàquet.",
+        "Posa el pa al plat."
+      ],
+      "items": [
+        4,
+        1,
+        4,
+        0
+      ]
+    }
+  ]
+}
